@@ -10,3 +10,5 @@ Det er en del ting som må plass:
 - Animasjoner når man har fullført en rad
 - Gjøre om en del kode som gjør det "klønete"
 - Slette alt som ikke er nødvendig
+- Fjerne en del overflødig kode
+- Vise rutenavn når du har fullført en quiz!
