@@ -2,7 +2,7 @@ Ruter Wordle>
 
 Det er en del ting som må plass:
 
-- Riktig ikon brukes
+- ~Riktig ikon brukes~
 - Teste at deling fungerer
 - Vurdere å flytte til nytt repository som heter Ruter Wordle
 - Legge til Ruter logoen på deling
